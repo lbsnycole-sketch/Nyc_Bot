@@ -44,7 +44,8 @@
     "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/lei-do-bem/noticias/parecer-tecnico-contestacao-ano-base-2021/publicacao-12-lote-recurso-adm-2021.pdf",
     "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/lei-do-bem/noticias/parecer-tecnico-contestacao-ano-base-2021/publicacao-13-lote-recurso-adm-2021.pdf",
     "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/lei-do-bem/noticias/parecer-tecnico-contestacao-ano-base-2021/publicacao-14-lote-contestacao-2021.pdf",
-    "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/lei-do-bem/noticias/parecer-tecnico-contestacao-ano-base-2021/publicacao-14-lote-recurso-adm-2021.pdf"
+    "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/lei-do-bem/noticias/parecer-tecnico-contestacao-ano-base-2021/publicacao-14-lote-recurso-adm-2021.pdf",
+    "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/lei-do-bem/noticias/parecer-tecnico-contestacao-ano-base-2021/publicacao-lei-do-bem-15-lote-rec-adm-ab-2021.pdf"
   ],
   "lotes_ativos": [
     "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/lei-do-bem/noticias/parecer-tecnico-ano-base-2022/publicacao-10-lote-recurso-adm-2022.pdf",
@@ -88,7 +89,8 @@
     "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/lei-do-bem/noticias/parecer-tecnico-contestacao-ano-base-2021/publicacao-12-lote-recurso-adm-2021.pdf",
     "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/lei-do-bem/noticias/parecer-tecnico-contestacao-ano-base-2021/publicacao-13-lote-recurso-adm-2021.pdf",
     "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/lei-do-bem/noticias/parecer-tecnico-contestacao-ano-base-2021/publicacao-14-lote-contestacao-2021.pdf",
-    "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/lei-do-bem/noticias/parecer-tecnico-contestacao-ano-base-2021/publicacao-14-lote-recurso-adm-2021.pdf"
+    "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/lei-do-bem/noticias/parecer-tecnico-contestacao-ano-base-2021/publicacao-14-lote-recurso-adm-2021.pdf",
+    "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/lei-do-bem/noticias/parecer-tecnico-contestacao-ano-base-2021/publicacao-lei-do-bem-15-lote-rec-adm-ab-2021.pdf"
   ],
   "historico": [
     {
@@ -315,13 +317,22 @@
       "numero": "14",
       "ano": "2021",
       "notificado_em": "2026-12-21T23:20:44+00:00"
+    },
+    {
+      "chave": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/lei-do-bem/noticias/parecer-tecnico-contestacao-ano-base-2021/publicacao-lei-do-bem-15-lote-rec-adm-ab-2021.pdf",
+      "titulo": "15º lote do Parecer Técnico (recurso administrativo) - ANO-BASE 2021",
+      "data": "28/12/2026",
+      "url": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/lei-do-bem/noticias/parecer-tecnico-contestacao-ano-base-2021/publicacao-lei-do-bem-15-lote-rec-adm-ab-2021.pdf",
+      "numero": "15",
+      "ano": "2021",
+      "notificado_em": "2026-12-29T02:40:52+00:00"
     }
   ],
-  "total_notificados": 25,
-  "ultima_notificacao": "2026-12-21T23:20:44+00:00",
-  "ultima_notificacao_data": "21/12/2026",
+  "total_notificados": 26,
+  "ultima_notificacao": "2026-12-29T02:40:52+00:00",
+  "ultima_notificacao_data": "28/12/2026",
   "ultimo_heartbeat": "2026-12-16T10:00:13+00:00",
-  "ultima_checagem_ok": "2026-12-28T19:44:16+00:00",
+  "ultima_checagem_ok": "2026-12-29T02:40:51+00:00",
   "falhas_consecutivas": 0,
   "alerta_pagina_enviado": false,
   "remocoes_pendentes": {}
